@@ -6,3 +6,6 @@ List of Book
 4. Don't make me think!
 5. 101 Design Ingredients
 6. Extreme Programming Installed
+
+List of CD
+1. Bodyslam Album คราม
